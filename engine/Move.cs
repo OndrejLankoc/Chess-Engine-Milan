@@ -47,12 +47,13 @@ namespace Engine
             Piece? promotedPiece = null;
             if (moveString.Length == 5)
             {
-                promotedPiece = moveString[4] switch
+                
+                promotedPiece = Char.ToLower(moveString[4]) switch
                 {
-                    'Q' => new Piece(PieceType.Queen, color),
-                    'R' => new Piece(PieceType.Rook, color),
-                    'B' => new Piece(PieceType.Bishop, color),
-                    'N' => new Piece(PieceType.Knight, color),
+                    'q' => new Piece(PieceType.Queen, color),
+                    'r' => new Piece(PieceType.Rook, color),
+                    'b' => new Piece(PieceType.Bishop, color),
+                    'n' => new Piece(PieceType.Knight, color),
                     _ => new Piece(PieceType.Queen, color)
                 };
             }
@@ -73,10 +74,10 @@ namespace Engine
             {
                 moveString += PromotedPiece.Type switch
                 {
-                    PieceType.Queen => "Q",
-                    PieceType.Rook => "R",
-                    PieceType.Bishop => "B",
-                    PieceType.Knight => "N"
+                    PieceType.Queen => "q",
+                    PieceType.Rook => "r",
+                    PieceType.Bishop => "b",
+                    PieceType.Knight => "n"
                 };
             }
             return moveString;

@@ -19,7 +19,7 @@ namespace Engine
                 switch (input)
                 {
                     case "uci":
-                        Console.WriteLine("id name Milan 2026-11-17");
+                        Console.WriteLine("id name Milan 2026-12-02");
                         Console.WriteLine("id author OL");
                         Console.WriteLine("uciok");
                         break;
